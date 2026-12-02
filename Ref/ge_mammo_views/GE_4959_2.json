@@ -1,0 +1,20 @@
+{
+	"Modality": "MG",
+	"Manufacturer": "GE",
+	"ManufacturersModelName": "Senograph DS ADS_32.04",
+	"InstitutionalDepartmentName": "None",
+	"BodyPart": "BREAST",
+	"SoftwareVersions": "Ads Application Package VERSION ADS_32.04",
+	"SeriesDescription": "POST US BX/FNA M",
+	"ProtocolName": "ROUTINE",
+	"ImageType": ["ORIGINAL", "PRIMARY"],
+	"DeidentificationMethod": ["DCM:113100/113101/113103/113105/113107/113108/113109/113111"],
+	"SeriesNumber": 4959,
+	"AcquisitionTime": "11:48:59.000000",
+	"ExposureTime": 0.815,
+	"XRayTubeCurrent": 62,
+	"XRayExposure": 51,
+	"BidsGuess": ["discard","_acq-_run-4959_localizer"],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}

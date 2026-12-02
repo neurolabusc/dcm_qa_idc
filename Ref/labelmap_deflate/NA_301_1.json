@@ -1,0 +1,30 @@
+{
+	"Modality": "SEG",
+	"ManufacturersModelName": "https://github.com/QIICR/dcmqi",
+	"InstitutionalDepartmentName": "None",
+	"DeviceSerialNumber": "0",
+	"BodyPart": "KIDNEY",
+	"SoftwareVersions": "506306a",
+	"StudyDescription": "Thorax^02CAP_Routine (Adult)",
+	"SeriesDescription": "RCC-AID kidney/mass/cyst seg, delayed, CT series 3",
+	"ProtocolName": "RCC-AID kidney/mass/cyst seg, delayed, CT series 3",
+	"ImageType": ["DERIVED", "PRIMARY"],
+	"RawImage": false,
+	"SeriesNumber": 301,
+	"SliceThickness": 5,
+	"SpacingBetweenSlices": 5,
+	"ImageOrientationPatientDICOM": [
+		1,
+		0,
+		0,
+		0,
+		1,
+		0	],
+	"Segments": [
+		{ "LabelValue": 0, "SegmentNumber": 0, "SegmentLabel": "Background", "RGB": [0, 0, 1], "SegmentedPropertyCategoryCode": {"CodeValue": "309825002", "CodingSchemeDesignator": "SCT", "CodeMeaning": "Spatial and Relational Concept"}, "SegmentedPropertyTypeCode": {"CodeValue": "125040", "CodingSchemeDesignator": "DCM", "CodeMeaning": "Background"} },
+		{ "LabelValue": 1, "SegmentNumber": 1, "SegmentLabel": "Kidney", "RGB": [212, 126, 151], "SegmentedPropertyCategoryCode": {"CodeValue": "91723000", "CodingSchemeDesignator": "SCT", "CodeMeaning": "Anatomical Structure"}, "SegmentedPropertyTypeCode": {"CodeValue": "64033007", "CodingSchemeDesignator": "SCT", "CodeMeaning": "Kidney"} },
+		{ "LabelValue": 2, "SegmentNumber": 2, "SegmentLabel": "Mass", "RGB": [144, 238, 144], "SegmentedPropertyCategoryCode": {"CodeValue": "49755003", "CodingSchemeDesignator": "SCT", "CodeMeaning": "Morphologically Abnormal Structure"}, "SegmentedPropertyTypeCode": {"CodeValue": "4147007", "CodingSchemeDesignator": "SCT", "CodeMeaning": "Mass"} }
+	],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}

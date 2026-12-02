@@ -1,0 +1,73 @@
+{
+	"Modality": "CT",
+	"Manufacturer": "Hitachi",
+	"ManufacturersModelName": "SCENARIA View",
+	"InstitutionalDepartmentName": "None",
+	"BodyPart": "CHESTABDPELVIS",
+	"PatientPosition": "FFS",
+	"SoftwareVersions": "0005",
+	"StudyDescription": "CT_CAP",
+	"SeriesDescription": "SCANOGRAM",
+	"ProtocolName": "SCANOGRAM",
+	"ImageType": ["ORIGINAL", "PRIMARY", "LOCALIZER"],
+	"DeidentificationMethod": ["Per DICOM PS 3.15 AnnexE. Details in 0012,0064"],
+	"DeidentificationMethodCodeSequence": [ 
+	  { 
+		"CodeValue": "113100",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Basic Application Confidentiality Profile"
+	  },
+	  { 
+		"CodeValue": "113101",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Pixel Data Option"
+	  },
+	  { 
+		"CodeValue": "113104",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Structured Content Option"
+	  },
+	  { 
+		"CodeValue": "113105",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Descriptors Option"
+	  },
+	  { 
+		"CodeValue": "113107",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Longitudinal Temporal Information Modified Dates Option"
+	  },
+	  { 
+		"CodeValue": "113108",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Patient Characteristics Option"
+	  },
+	  { 
+		"CodeValue": "113109",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Device Identity Option"
+	  },
+	  { 
+		"CodeValue": "113111",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Safe Private Option"
+	  }
+	],
+	"SeriesNumber": 1,
+	"AcquisitionTime": "15:46:15.900000",
+	"AcquisitionNumber": 1,
+	"ConvolutionKernel": "03",
+	"ExposureTime": 7.5,
+	"XRayTubeCurrent": 25,
+	"XRayExposure": 188,
+	"ImageOrientationPatientDICOM": [
+		0,
+		0,
+		-1,
+		0,
+		1,
+		0	],
+	"BidsGuess": ["ct","_ct"],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}
