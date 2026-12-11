@@ -4,7 +4,7 @@ dcm_qa_idc is a regression suite for [dcm2niix](https://github.com/rordenlab/dcm
 
 ## Running
 
-`./batch.sh` (or `./batch.sh /path/to/dcm2niix`, or `exenam=/path/to/dcm2niix ./batch.sh`). `In/fetch.sh` first downloads the DICOMs listed in `In/manifest.tsv` from IDC's public buckets and verifies their SHA-256 (about 21 MB; cached in `In/<case>/`). Each case is converted with `-b y -ba y -z n -f '%m_%s_%r'` (`%r` keeps the two mammography views' names independent of file order) and must exit 0; NIfTI files must be byte-identical to the gzipped `Ref`, and JSON identical except `ConversionSoftwareVersion`.
+`./batch.sh` (or `./batch.sh /path/to/dcm2niix`, or `exenam=/path/to/dcm2niix ./batch.sh`). `In/fetch.sh` first downloads the DICOMs listed in `In/manifest.tsv` from IDC's public buckets and verifies their SHA-256 (about 35 MB; cached in `In/<case>/`). Each case is converted with `-b y -ba y -z n -f '%m_%s_%r'` (`%r` keeps the two mammography views' names independent of file order) and must exit 0; NIfTI files must be byte-identical to the gzipped `Ref`, and JSON identical except `ConversionSoftwareVersion`.
 
 ## Cases
 
@@ -16,6 +16,8 @@ dcm_qa_idc is a regression suite for [dcm2niix](https://github.com/rordenlab/dcm
 | `siemens_xa` | XA with ImagerPixelSpacing (0018,1164) but no PixelSpacing | 0.308 mm voxels, not 1 mm |
 | `ge_mammo_views` | MG For Processing, CC and ML views in one series, ImagerPixelSpacing only | two images, 0.094 mm voxels |
 | `labelmap_deflate` | Label Map Segmentation (LABELMAP) in Deflated Explicit VR Little Endian | 3D label volume with Segments table |
+| `siemens_gsp_original` | Siemens MR series whose one graphic slice position image (`ORIGINAL\SECONDARY\GSP`) is the only copy of its slice | GSP slice kept: equidistant 44-slice volume, no `_Eq` |
+| `siemens_gsp_derived` | As above, `DERIVED\SECONDARY\GSP` | as above, 34 slices |
 
 ## Sources and licenses
 
@@ -29,5 +31,7 @@ All data are CC BY; cite the source collections when reusing them.
 | `siemens_xa` | cmb_mml | CC BY 4.0 | [10.7937/szkb-sw39](https://doi.org/10.7937/szkb-sw39) | 1.3.6.1.4.1.14519.5.2.1.42832551279901706221289907793622253532 |
 | `ge_mammo_views` | tcga_brca | CC BY 3.0 | [10.7937/k9/tcia.2016.ab2nazrp](https://doi.org/10.7937/k9/tcia.2016.ab2nazrp) | 1.3.6.1.4.1.14519.5.2.1.9203.4002.660868224266283365432726865200 |
 | `labelmap_deflate` | tcga_kirc | CC BY 4.0 | [10.5281/zenodo.22284133](https://doi.org/10.5281/zenodo.22284133) | 1.2.276.0.7230010.3.1.3.0.60199.1787705794.903270 |
+| `siemens_gsp_original` | eay131 | CC BY 4.0 | [10.7937/c5ke-yx42](https://doi.org/10.7937/c5ke-yx42) | 1.3.6.1.4.1.14519.5.2.1.1620.1226.272860975084032170642349638800 |
+| `siemens_gsp_derived` | eay131 | CC BY 4.0 | [10.7937/c5ke-yx42](https://doi.org/10.7937/c5ke-yx42) | 1.3.6.1.4.1.14519.5.2.1.1620.1226.273233183681625735714292854459 |
 
 Fedorov A, et al. National Cancer Institute Imaging Data Commons: Toward Transparency, Reproducibility, and Scalability in Imaging Artificial Intelligence. RadioGraphics 2023; 43(12): e230180. https://doi.org/10.1148/rg.230180
