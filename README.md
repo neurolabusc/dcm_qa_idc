@@ -18,6 +18,7 @@ dcm_qa_idc is a regression suite for [dcm2niix](https://github.com/rordenlab/dcm
 | `labelmap_deflate` | Label Map Segmentation (LABELMAP) in Deflated Explicit VR Little Endian | 3D label volume with Segments table |
 | `siemens_gsp_original` | Siemens MR series whose one graphic slice position image (`ORIGINAL\SECONDARY\GSP`) is the only copy of its slice | GSP slice kept: equidistant 44-slice volume, no `_Eq` |
 | `siemens_gsp_derived` | As above, `DERIVED\SECONDARY\GSP` | as above, 34 slices |
+| `ge_ct_jpeg_extended` | NLST CT slice in 12-bit JPEG Extended (`1.2.840.10008.1.2.4.51`), as distributed | decoded with the built-in nanojpeg: within 1 of DCMTK `dcmdjpeg` (3% of voxels differ). TurboJPEG builds reject 12-bit JPEG, so they fail this case |
 
 ## Sources and licenses
 
@@ -33,5 +34,6 @@ All data are CC BY; cite the source collections when reusing them.
 | `labelmap_deflate` | tcga_kirc | CC BY 4.0 | [10.5281/zenodo.22284133](https://doi.org/10.5281/zenodo.22284133) | 1.2.276.0.7230010.3.1.3.0.60199.1787705794.903270 |
 | `siemens_gsp_original` | eay131 | CC BY 4.0 | [10.7937/c5ke-yx42](https://doi.org/10.7937/c5ke-yx42) | 1.3.6.1.4.1.14519.5.2.1.1620.1226.272860975084032170642349638800 |
 | `siemens_gsp_derived` | eay131 | CC BY 4.0 | [10.7937/c5ke-yx42](https://doi.org/10.7937/c5ke-yx42) | 1.3.6.1.4.1.14519.5.2.1.1620.1226.273233183681625735714292854459 |
+| `ge_ct_jpeg_extended` | nlst | CC BY 4.0 | [10.7937/tcia.hmq8-j677](https://doi.org/10.7937/tcia.hmq8-j677) | 1.3.6.1.4.1.14519.5.2.1.7009.9004.300915470453119236782416009817 |
 
 Fedorov A, et al. National Cancer Institute Imaging Data Commons: Toward Transparency, Reproducibility, and Scalability in Imaging Artificial Intelligence. RadioGraphics 2023; 43(12): e230180. https://doi.org/10.1148/rg.230180

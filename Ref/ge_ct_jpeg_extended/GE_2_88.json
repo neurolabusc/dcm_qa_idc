@@ -1,0 +1,63 @@
+{
+	"Modality": "CT",
+	"Manufacturer": "GE",
+	"ManufacturersModelName": "LightSpeed Ultra",
+	"InstitutionalDepartmentName": "None",
+	"StationName": "GECT_OC0",
+	"BodyPart": "CHEST",
+	"SoftwareVersions": "LightSpeedApps308I.2_H3.1M5",
+	"StudyDescription": "NLST-ACRIN",
+	"SeriesDescription": "1,DPA,GE,LSULT,STANDARD,318,2.5,120,50,37,1.4",
+	"ProtocolName": "1,DPA,GE,LSULT,STANDARD,318,2.5,120,50,37,1.4",
+	"ImageType": ["DERIVED", "PRIMARY", "AXIAL"],
+	"RawImage": false,
+	"DeidentificationMethod": ["{Per DICOM PS 3.15 AnnexE. Details in 0012,0064}"],
+	"DeidentificationMethodCodeSequence": [ 
+	  { 
+		"CodeValue": "113100",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Basic Application Confidentiality Profile"
+	  },
+	  { 
+		"CodeValue": "113101",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Pixel Data Option"
+	  },
+	  { 
+		"CodeValue": "113103",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Graphics Option"
+	  },
+	  { 
+		"CodeValue": "113105",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Clean Descriptors Option"
+	  },
+	  { 
+		"CodeValue": "113107",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Longitudinal With Modified Dates Option"
+	  },
+	  { 
+		"CodeValue": "113109",
+		"CodingSchemeDesignator": "DCM",
+		"CodeMeaning": "Retain Device Identity Option"
+	  }
+	],
+	"SeriesNumber": 2,
+	"AcquisitionNumber": 1,
+	"ConvolutionKernel": "STANDARD",
+	"ExposureTime": 0.649,
+	"XRayTubeCurrent": 100,
+	"XRayExposure": 1147,
+	"ImageOrientationPatientDICOM": [
+		1,
+		0,
+		0,
+		0,
+		1,
+		0	],
+	"BidsGuess": ["ct","_ct"],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}
